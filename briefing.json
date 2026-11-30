@@ -1,48 +1,48 @@
 {
-  "date": "27/11/2026",
+  "date": "30/11/2026",
   "regime": {
-    "label": "NEUTRAL / BALANCED",
-    "summary": "O regime atual NEUTRAL com perfil BALANCED sugere que os investidores devem buscar equilíbrio em suas carteiras, favorecendo ativos defensivos e fundos imobiliários de papel devido aos juros elevados."
+    "label": "BULL / RISK_ON",
+    "summary": "O regime atual BULL com perfil RISK_ON indica um mercado otimista, favorecendo ativos de risco devido à confiança dos investidores em um cenário de crescimento econômico."
   },
   "opportunities": [
     {
       "ticker": "HAPV3",
       "name": "Hapvida ON",
-      "value": "35",
-      "price": "R$ 7,10",
-      "score": "0.817",
-      "reason": "Hapvida ON se destaca pelo forte momentum, com alta de 15.26% nos últimos 5 dias, e está bem posicionada no setor de saúde, que é favorecido no regime BALANCED.",
-      "potential": "Com um score elevado de 0.817, o ativo tem potencial de continuar sua trajetória de alta, especialmente em um ambiente de mercado equilibrado.",
+      "value": "36",
+      "price": "R$ 7,32",
+      "score": "0.865",
+      "reason": "Hapvida ON apresenta um forte momentum com um aumento de 26.21% nos últimos 5 dias, beneficiando-se do ambiente RISK_ON que favorece o setor de saúde.",
+      "potential": "Dado o alto score e o regime atual, há potencial para continuidade no crescimento de curto prazo.",
+      "risk": "Médio",
+      "horizon": "Curto prazo"
+    },
+    {
+      "ticker": "RADL3",
+      "name": "Raia Drogasil ON",
+      "value": "33",
+      "price": "R$ 17,57",
+      "score": "0.807",
+      "reason": "Raia Drogasil ON, com um crescimento de 19.61% em 5 dias, se beneficia da estabilidade econômica e da demanda resiliente no setor de saúde.",
+      "potential": "O potencial é positivo, sustentado por um score robusto e a tendência do mercado.",
       "risk": "Médio",
       "horizon": "Curto a médio prazo"
     },
     {
-      "ticker": "LREN3",
-      "name": "Lojas Renner ON",
-      "value": "33",
-      "price": "R$ 10,52",
-      "score": "0.782",
-      "reason": "Lojas Renner ON apresenta um bom desempenho recente com alta de 15.60% em 5 dias, mostrando resiliência no setor de varejo, mesmo em um cenário de juros elevados.",
-      "potential": "A empresa pode se beneficiar de uma recuperação gradual no consumo, com potencial de valorização moderada.",
-      "risk": "Médio",
-      "horizon": "Médio prazo"
-    },
-    {
-      "ticker": "SBSP3",
-      "name": "Sabesp ON",
-      "value": "32",
-      "price": "R$ 30,13",
-      "score": "0.758",
-      "reason": "Sabesp ON, com alta de 10.16% em 5 dias, é uma escolha defensiva sólida no setor de utilidades, que tende a ser menos volátil em um regime neutro.",
-      "potential": "Com um score de 0.758, o ativo oferece uma boa relação risco-retorno, especialmente para investidores buscando estabilidade.",
-      "risk": "Baixo",
-      "horizon": "Médio a longo prazo"
+      "ticker": "CSAN3",
+      "name": "Cosan ON",
+      "value": "31",
+      "price": "R$ 3,95",
+      "score": "0.743",
+      "reason": "Cosan ON demonstra forte recuperação de 25.80% em 5 dias, atraindo investidores em busca de oportunidades no setor de energia.",
+      "potential": "A alta volatilidade sugere um potencial de crescimento, mas com riscos associados ao regime atual.",
+      "risk": "Alto",
+      "horizon": "Curto prazo"
     }
   ],
   "macro_indicators": [
     {
       "label": "SELIC",
-      "value": "N/D",
+      "value": "13,65%",
       "sub": "tendência: estável",
       "trend": "neutral"
     },
@@ -54,41 +54,41 @@
     },
     {
       "label": "Dólar",
-      "value": "R$ 5,54",
+      "value": "R$ 5,55",
       "sub": "PTAX venda",
       "trend": "neutral"
     },
     {
       "label": "IBOV",
-      "value": "177.133",
-      "sub": "+0.19% hoje",
+      "value": "178.348",
+      "sub": "+1.01% hoje",
       "trend": "up"
     }
   ],
-  "macro_summary": "Com a SELIC estável e o IPCA em 4,63%, a inflação está sob controle, permitindo um ambiente de juros elevados que favorece investimentos defensivos. O IBOV subiu 0.19%, refletindo um mercado ligeiramente otimista. Para quem vai aportar R$100 hoje, a escolha por ativos defensivos pode ser uma estratégia prudente neste cenário equilibrado.",
+  "macro_summary": "Com a SELIC em 13,65% e estável, o ambiente de juros altos mantém a atratividade dos ativos de renda fixa, enquanto o IPCA em 4,63% sugere controle da inflação. O IBOV subiu 1.01%, refletindo o otimismo do mercado em um contexto RISK_ON, incentivando alocações em ativos de risco mesmo para pequenos aportes de R$100.",
   "analysts": {
     "enter": [
-      "HAPV3 — devido ao forte momentum e score elevado"
+      "HAPV3 — devido ao seu alto score e forte momentum recente"
     ],
     "reinforce": [
-      "SBSP3 — bom momentum em 21 dias e perfil defensivo"
+      "RADL3 — bom momentum de 21 dias, aproveitando o ambiente favorável"
     ],
     "avoid": [
-      "Setor de saúde — apesar do bom desempenho recente, pode enfrentar volatilidade"
+      "Setor de tecnologia — momentum negativo com rotação setorial de 0.60"
     ],
     "realize": [
-      "LREN3 — após alta significativa, pode estar sobrecomprado"
+      "CSAN3 — após alta de 68.09% em 21 dias, pode estar sobrecomprado"
     ]
   },
   "bbas3_metrics": [
     {
       "label": "Cotação",
-      "value": "R$ 16,80",
+      "value": "R$ 16,68",
       "trend": "neutral"
     },
     {
       "label": "Var. dia",
-      "value": "+1.57%",
+      "value": "-1.30%",
       "trend": "neutral"
     },
     {
@@ -98,7 +98,7 @@
     },
     {
       "label": "Upside",
-      "value": "+54.9%",
+      "value": "+56.0%",
       "trend": "up"
     },
     {
@@ -113,20 +113,19 @@
     }
   ],
   "bbas3_strategy": "Aguardar",
-  "bbas3_summary": "Status BBAS3 hoje: cotação em R$ 16,80 com variação de +1.57%. No contexto pós-1T26, o banco enfrentou um lucro reduzido em 53% e inadimplência agro de 6.22%. O próximo gatilho será o resultado do 2T26 em agosto, que poderá indicar uma recuperação ou necessidade de ajustes estratégicos.",
+  "bbas3_summary": "BBAS3 está cotada a R$ 16,68, com uma variação de -1.30% no dia. No contexto pós-1T26, onde o lucro caiu 53% e a inadimplência no setor agro está em 6.22%, o próximo gatilho será o resultado do 2T26 em agosto. A estratégia é aguardar, considerando o potencial de upside de 55.98% até o alvo consenso de R$ 26,02.",
   "executive_summary": {
-    "smartest_move": "Investir em HAPV3 com alocação de R$35, aproveitando o momentum positivo e o regime favorável.",
-    "biggest_risk": "A volatilidade no setor de saúde, apesar do bom desempenho recente, pode representar um risco em um regime NEUTRAL.",
-    "best_opportunity": "HAPV3 oferece assimetria risco-retorno atrativa com um score de 0.817 e momentum positivo.",
-    "common_mistake": "Subestimar a importância de diversificação em um cenário de juros elevados e regime neutro."
+    "smartest_move": "Investir em HAPV3, alocando R$36, aproveitando seu forte momentum e ambiente favorável.",
+    "biggest_risk": "A volatilidade no setor de energia, exemplificada por CSAN3, que apesar do potencial, apresenta risco elevado.",
+    "best_opportunity": "Hapvida ON oferece uma assimetria risco-retorno favorável, com alta recente e score elevado.",
+    "common_mistake": "Ignorar a importância do regime BULL/RISK_ON e não ajustar a carteira para aproveitar o otimismo do mercado."
   },
   "_meta": {
-    "generated_at": "2026-11-27T16:14:50.863318-03:00",
-    "regime": "NEUTRAL / BALANCED",
+    "generated_at": "2026-11-30T19:59:22.496528-03:00",
+    "regime": "BULL / RISK_ON",
     "sectors": [
-      "varejo",
       "saude",
-      "utilidades"
+      "energia"
     ],
     "diversity_ok": true,
     "pipeline": "v2.0-quant"
