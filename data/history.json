@@ -1,57 +1,5 @@
 [
   {
-    "date": "2026-10-20",
-    "regime": {
-      "regime": "BULL",
-      "perfil": "RISK_ON",
-      "high_rates": true,
-      "ibov_today": 1.28,
-      "r21d": 0.12128728155418428,
-      "r63d": 0.16979589674341586
-    },
-    "opportunities": [
-      {
-        "ticker": "LREN3",
-        "name": "Lojas Renner ON",
-        "value": "35",
-        "price": "R$ 14,85",
-        "score": "0.778",
-        "reason": "Lojas Renner se destaca no setor de varejo com um momentum positivo de +7.22% nos últimos 5 dias, beneficiando-se do regime RISK_ON que favorece ativos de risco.",
-        "potential": "Com um score de 0.778, a ação tem potencial de continuar sua trajetória de alta no curto prazo, especialmente em um ambiente de mercado otimista.",
-        "risk": "Médio",
-        "horizon": "Curto prazo"
-      },
-      {
-        "ticker": "CSAN3",
-        "name": "Cosan ON",
-        "value": "33",
-        "price": "R$ 5,25",
-        "score": "0.735",
-        "reason": "Cosan ON apresenta um forte desempenho de +43.84% em 21 dias, impulsionado por sua alta novelty score de 1.0, indicando inovação ou mudanças significativas.",
-        "potential": "O potencial de crescimento é significativo, dado o forte momentum recente e a capacidade da empresa de se adaptar rapidamente às condições de mercado.",
-        "risk": "Médio",
-        "horizon": "Curto a médio prazo"
-      },
-      {
-        "ticker": "RENT3",
-        "name": "Localiza ON",
-        "value": "32",
-        "price": "R$ 52,46",
-        "score": "0.727",
-        "reason": "Localiza ON tem se beneficiado do regime RISK_ON com um crescimento de +44.92% em 21 dias, refletindo uma forte demanda por seus serviços no setor de consumo.",
-        "potential": "Com um score de 0.727, a ação tem potencial para continuar atraindo investidores, especialmente em um mercado otimista.",
-        "risk": "Médio",
-        "horizon": "Curto prazo"
-      }
-    ],
-    "macro": {
-      "selic": "13,65%",
-      "ipca": "4,58%",
-      "dolar": "R$ 5,06",
-      "ibov": "207.695"
-    }
-  },
-  {
     "date": "2026-10-21",
     "regime": {
       "regime": "BULL",
@@ -1557,6 +1505,58 @@
       "ipca": "4,63%",
       "dolar": "R$ 5,55",
       "ibov": "178.348"
+    }
+  },
+  {
+    "date": "2026-12-02",
+    "regime": {
+      "regime": "NEUTRAL",
+      "perfil": "RISK_OFF",
+      "high_rates": true,
+      "ibov_today": -2.08,
+      "r21d": 0.03218351400234062,
+      "r63d": null
+    },
+    "opportunities": [
+      {
+        "ticker": "HAPV3",
+        "name": "Hapvida ON",
+        "value": "35",
+        "price": "R$ 7,32",
+        "score": "0.782",
+        "reason": "Hapvida ON destaca-se pelo forte momentum, com alta de 26.21% nos últimos 5 dias, beneficiando-se do setor de saúde que é tradicionalmente defensivo em regimes RISK_OFF.",
+        "potential": "Com um score elevado e bom ajuste ao regime, há potencial para continuidade do desempenho positivo, especialmente em um ambiente de aversão ao risco.",
+        "risk": "Médio",
+        "horizon": "Curto a médio prazo"
+      },
+      {
+        "ticker": "CMIG4",
+        "name": "Cemig PN",
+        "value": "33",
+        "price": "R$ 11,47",
+        "score": "0.76",
+        "reason": "Cemig PN é uma escolha sólida em utilidades, um setor defensivo que se beneficia de juros elevados, com um crescimento de 6.40% em 5 dias.",
+        "potential": "O potencial é sustentado pela estabilidade do setor de utilidades e pelo ajuste ao regime atual.",
+        "risk": "Baixo",
+        "horizon": "Médio prazo"
+      },
+      {
+        "ticker": "VIVT3",
+        "name": "Telefônica Vivo ON",
+        "value": "32",
+        "price": "R$ 35,39",
+        "score": "0.731",
+        "reason": "Telefônica Vivo ON, com um crescimento de 15.13% em 21 dias, é uma opção defensiva em telecomunicações, ajustando-se bem ao regime RISK_OFF.",
+        "potential": "Há potencial de estabilidade e crescimento moderado, dado o ajuste ao regime e o desempenho recente.",
+        "risk": "Médio",
+        "horizon": "Médio prazo"
+      }
+    ],
+    "macro": {
+      "selic": "N/D",
+      "ipca": "4,63%",
+      "dolar": "R$ 5,57",
+      "ibov": "174.631"
     }
   }
 ]

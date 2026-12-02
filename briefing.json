@@ -1,48 +1,48 @@
 {
-  "date": "30/11/2026",
+  "date": "02/12/2026",
   "regime": {
-    "label": "BULL / RISK_ON",
-    "summary": "O regime atual BULL com perfil RISK_ON indica um mercado otimista, favorecendo ativos de risco devido à confiança dos investidores em um cenário de crescimento econômico."
+    "label": "NEUTRAL / RISK_OFF",
+    "summary": "O regime atual NEUTRAL com perfil RISK_OFF indica um ambiente de cautela, onde investidores tendem a favorecer ativos defensivos e FIIs de papel, devido à percepção de risco elevado."
   },
   "opportunities": [
     {
       "ticker": "HAPV3",
       "name": "Hapvida ON",
-      "value": "36",
+      "value": "35",
       "price": "R$ 7,32",
-      "score": "0.865",
-      "reason": "Hapvida ON apresenta um forte momentum com um aumento de 26.21% nos últimos 5 dias, beneficiando-se do ambiente RISK_ON que favorece o setor de saúde.",
-      "potential": "Dado o alto score e o regime atual, há potencial para continuidade no crescimento de curto prazo.",
-      "risk": "Médio",
-      "horizon": "Curto prazo"
-    },
-    {
-      "ticker": "RADL3",
-      "name": "Raia Drogasil ON",
-      "value": "33",
-      "price": "R$ 17,57",
-      "score": "0.807",
-      "reason": "Raia Drogasil ON, com um crescimento de 19.61% em 5 dias, se beneficia da estabilidade econômica e da demanda resiliente no setor de saúde.",
-      "potential": "O potencial é positivo, sustentado por um score robusto e a tendência do mercado.",
+      "score": "0.782",
+      "reason": "Hapvida ON destaca-se pelo forte momentum, com alta de 26.21% nos últimos 5 dias, beneficiando-se do setor de saúde que é tradicionalmente defensivo em regimes RISK_OFF.",
+      "potential": "Com um score elevado e bom ajuste ao regime, há potencial para continuidade do desempenho positivo, especialmente em um ambiente de aversão ao risco.",
       "risk": "Médio",
       "horizon": "Curto a médio prazo"
     },
     {
-      "ticker": "CSAN3",
-      "name": "Cosan ON",
-      "value": "31",
-      "price": "R$ 3,95",
-      "score": "0.743",
-      "reason": "Cosan ON demonstra forte recuperação de 25.80% em 5 dias, atraindo investidores em busca de oportunidades no setor de energia.",
-      "potential": "A alta volatilidade sugere um potencial de crescimento, mas com riscos associados ao regime atual.",
-      "risk": "Alto",
-      "horizon": "Curto prazo"
+      "ticker": "CMIG4",
+      "name": "Cemig PN",
+      "value": "33",
+      "price": "R$ 11,47",
+      "score": "0.76",
+      "reason": "Cemig PN é uma escolha sólida em utilidades, um setor defensivo que se beneficia de juros elevados, com um crescimento de 6.40% em 5 dias.",
+      "potential": "O potencial é sustentado pela estabilidade do setor de utilidades e pelo ajuste ao regime atual.",
+      "risk": "Baixo",
+      "horizon": "Médio prazo"
+    },
+    {
+      "ticker": "VIVT3",
+      "name": "Telefônica Vivo ON",
+      "value": "32",
+      "price": "R$ 35,39",
+      "score": "0.731",
+      "reason": "Telefônica Vivo ON, com um crescimento de 15.13% em 21 dias, é uma opção defensiva em telecomunicações, ajustando-se bem ao regime RISK_OFF.",
+      "potential": "Há potencial de estabilidade e crescimento moderado, dado o ajuste ao regime e o desempenho recente.",
+      "risk": "Médio",
+      "horizon": "Médio prazo"
     }
   ],
   "macro_indicators": [
     {
       "label": "SELIC",
-      "value": "13,65%",
+      "value": "N/D",
       "sub": "tendência: estável",
       "trend": "neutral"
     },
@@ -54,30 +54,30 @@
     },
     {
       "label": "Dólar",
-      "value": "R$ 5,55",
+      "value": "R$ 5,57",
       "sub": "PTAX venda",
       "trend": "neutral"
     },
     {
       "label": "IBOV",
-      "value": "178.348",
-      "sub": "+1.01% hoje",
-      "trend": "up"
+      "value": "174.631",
+      "sub": "-2.08% hoje",
+      "trend": "down"
     }
   ],
-  "macro_summary": "Com a SELIC em 13,65% e estável, o ambiente de juros altos mantém a atratividade dos ativos de renda fixa, enquanto o IPCA em 4,63% sugere controle da inflação. O IBOV subiu 1.01%, refletindo o otimismo do mercado em um contexto RISK_ON, incentivando alocações em ativos de risco mesmo para pequenos aportes de R$100.",
+  "macro_summary": "Com a SELIC estável e o IPCA em 4,63%, o ambiente macroeconômico sugere uma inflação controlada, mas o IBOV em queda de 2.08% reflete a aversão ao risco. Em um regime RISK_OFF, investidores podem buscar segurança em ativos defensivos ao alocar R$100 hoje.",
   "analysts": {
     "enter": [
-      "HAPV3 — devido ao seu alto score e forte momentum recente"
+      "HAPV3 — devido ao forte momentum de 26.21% em 5 dias"
     ],
     "reinforce": [
-      "RADL3 — bom momentum de 21 dias, aproveitando o ambiente favorável"
+      "CMIG4 — pelo desempenho consistente e ajuste ao regime"
     ],
     "avoid": [
-      "Setor de tecnologia — momentum negativo com rotação setorial de 0.60"
+      "Setor de tecnologia — momentum de apenas 0.60 em 5 dias"
     ],
     "realize": [
-      "CSAN3 — após alta de 68.09% em 21 dias, pode estar sobrecomprado"
+      "HAPV3 — após alta de 72.24% em 21 dias, pode estar sobrecomprado"
     ]
   },
   "bbas3_metrics": [
@@ -113,19 +113,20 @@
     }
   ],
   "bbas3_strategy": "Aguardar",
-  "bbas3_summary": "BBAS3 está cotada a R$ 16,68, com uma variação de -1.30% no dia. No contexto pós-1T26, onde o lucro caiu 53% e a inadimplência no setor agro está em 6.22%, o próximo gatilho será o resultado do 2T26 em agosto. A estratégia é aguardar, considerando o potencial de upside de 55.98% até o alvo consenso de R$ 26,02.",
+  "bbas3_summary": "Status BBAS3 hoje: a cotação está em R$ 16,68 com variação de -1.30%. Após o 1T26, com lucro caindo 53% e inadimplência agro em 6.22%, o próximo gatilho será o resultado do 2T26 em agosto. A recomendação é aguardar devido à incerteza atual.",
   "executive_summary": {
-    "smartest_move": "Investir em HAPV3, alocando R$36, aproveitando seu forte momentum e ambiente favorável.",
-    "biggest_risk": "A volatilidade no setor de energia, exemplificada por CSAN3, que apesar do potencial, apresenta risco elevado.",
-    "best_opportunity": "Hapvida ON oferece uma assimetria risco-retorno favorável, com alta recente e score elevado.",
-    "common_mistake": "Ignorar a importância do regime BULL/RISK_ON e não ajustar a carteira para aproveitar o otimismo do mercado."
+    "smartest_move": "Alocar R$35 em HAPV3 devido ao forte momentum e ajuste ao regime.",
+    "biggest_risk": "A volatilidade do IBOV, que caiu 2.08%, representa um risco concreto em um regime RISK_OFF.",
+    "best_opportunity": "HAPV3 apresenta uma assimetria risco-retorno favorável com crescimento expressivo em 5 e 21 dias.",
+    "common_mistake": "Ignorar o ajuste ao regime atual e investir em setores com baixo momentum, como tecnologia."
   },
   "_meta": {
-    "generated_at": "2026-11-30T19:59:22.496528-03:00",
-    "regime": "BULL / RISK_ON",
+    "generated_at": "2026-12-02T04:22:13.527173-03:00",
+    "regime": "NEUTRAL / RISK_OFF",
     "sectors": [
-      "saude",
-      "energia"
+      "utilidades",
+      "telecom",
+      "saude"
     ],
     "diversity_ok": true,
     "pipeline": "v2.0-quant"
