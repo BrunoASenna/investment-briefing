@@ -1,48 +1,48 @@
 {
-  "date": "02/12/2026",
+  "date": "03/12/2026",
   "regime": {
     "label": "NEUTRAL / RISK_OFF",
-    "summary": "O regime atual NEUTRAL com perfil RISK_OFF indica um ambiente de cautela, onde investidores tendem a favorecer ativos defensivos e FIIs de papel, devido à percepção de risco elevado."
+    "summary": "O regime atual NEUTRAL com perfil RISK_OFF sugere cautela, favorecendo investimentos em ativos defensivos e fundos imobiliários de papel, enquanto os investidores buscam proteção em um ambiente de incertezas."
   },
   "opportunities": [
     {
-      "ticker": "HAPV3",
-      "name": "Hapvida ON",
-      "value": "35",
-      "price": "R$ 7,32",
-      "score": "0.782",
-      "reason": "Hapvida ON destaca-se pelo forte momentum, com alta de 26.21% nos últimos 5 dias, beneficiando-se do setor de saúde que é tradicionalmente defensivo em regimes RISK_OFF.",
-      "potential": "Com um score elevado e bom ajuste ao regime, há potencial para continuidade do desempenho positivo, especialmente em um ambiente de aversão ao risco.",
-      "risk": "Médio",
+      "ticker": "FLRY3",
+      "name": "Fleury ON",
+      "value": "36",
+      "price": "R$ 23,55",
+      "score": "0.869",
+      "reason": "Fleury ON se destaca pelo forte momentum de 4.90% nos últimos 5 dias, sendo um ativo do setor de saúde que tende a ser resiliente em períodos de aversão ao risco, como o atual regime RISK_OFF.",
+      "potential": "Com um score elevado, FLRY3 tem potencial de continuar performando bem, especialmente em um cenário de estabilidade econômica.",
+      "risk": "Baixo",
       "horizon": "Curto a médio prazo"
     },
     {
-      "ticker": "CMIG4",
-      "name": "Cemig PN",
+      "ticker": "RADL3",
+      "name": "Raia Drogasil ON",
       "value": "33",
-      "price": "R$ 11,47",
-      "score": "0.76",
-      "reason": "Cemig PN é uma escolha sólida em utilidades, um setor defensivo que se beneficia de juros elevados, com um crescimento de 6.40% em 5 dias.",
-      "potential": "O potencial é sustentado pela estabilidade do setor de utilidades e pelo ajuste ao regime atual.",
+      "price": "R$ 16,83",
+      "score": "0.784",
+      "reason": "Raia Drogasil ON apresenta um crescimento de 9.07% em 5 dias, beneficiando-se do setor de saúde, que é defensivo, e do regime RISK_OFF, que favorece empresas com demanda estável.",
+      "potential": "RADL3 pode continuar a se beneficiar da demanda consistente por produtos farmacêuticos, mantendo um crescimento estável.",
       "risk": "Baixo",
-      "horizon": "Médio prazo"
+      "horizon": "Curto a médio prazo"
     },
     {
       "ticker": "VIVT3",
       "name": "Telefônica Vivo ON",
-      "value": "32",
-      "price": "R$ 35,39",
-      "score": "0.731",
-      "reason": "Telefônica Vivo ON, com um crescimento de 15.13% em 21 dias, é uma opção defensiva em telecomunicações, ajustando-se bem ao regime RISK_OFF.",
-      "potential": "Há potencial de estabilidade e crescimento moderado, dado o ajuste ao regime e o desempenho recente.",
+      "value": "31",
+      "price": "R$ 35,19",
+      "score": "0.732",
+      "reason": "Telefônica Vivo ON teve um desempenho positivo de 14.63% em 21 dias, sendo uma escolha sólida no setor de telecomunicações, que oferece estabilidade em tempos de incerteza econômica.",
+      "potential": "A estabilidade do setor de telecomunicações pode continuar a oferecer retornos consistentes para VIVT3.",
       "risk": "Médio",
-      "horizon": "Médio prazo"
+      "horizon": "Curto a médio prazo"
     }
   ],
   "macro_indicators": [
     {
       "label": "SELIC",
-      "value": "N/D",
+      "value": "13,65%",
       "sub": "tendência: estável",
       "trend": "neutral"
     },
@@ -54,41 +54,41 @@
     },
     {
       "label": "Dólar",
-      "value": "R$ 5,57",
+      "value": "R$ 5,59",
       "sub": "PTAX venda",
       "trend": "neutral"
     },
     {
       "label": "IBOV",
-      "value": "174.631",
-      "sub": "-2.08% hoje",
+      "value": "172.625",
+      "sub": "-1.15% hoje",
       "trend": "down"
     }
   ],
-  "macro_summary": "Com a SELIC estável e o IPCA em 4,63%, o ambiente macroeconômico sugere uma inflação controlada, mas o IBOV em queda de 2.08% reflete a aversão ao risco. Em um regime RISK_OFF, investidores podem buscar segurança em ativos defensivos ao alocar R$100 hoje.",
+  "macro_summary": "Com a SELIC em 13,65% e uma inflação acumulada de 4,63% em 12 meses, o cenário econômico permanece desafiador, pressionando o consumo e investimentos. O IBOV recuou 1.15% hoje, refletindo o sentimento de aversão ao risco. Investidores que aportarem R$100 hoje devem considerar ativos defensivos para mitigar riscos em um ambiente de juros altos e incertezas econômicas.",
   "analysts": {
     "enter": [
-      "HAPV3 — devido ao forte momentum de 26.21% em 5 dias"
+      "FLRY3 — devido ao forte momentum e resiliência do setor de saúde"
     ],
     "reinforce": [
-      "CMIG4 — pelo desempenho consistente e ajuste ao regime"
+      "VIVT3 — pelo desempenho positivo em 21 dias e estabilidade do setor"
     ],
     "avoid": [
-      "Setor de tecnologia — momentum de apenas 0.60 em 5 dias"
+      "Magazine Luiza — devido à volatilidade pós-eleições"
     ],
     "realize": [
-      "HAPV3 — após alta de 72.24% em 21 dias, pode estar sobrecomprado"
+      "Tenda — após queda significativa, pode haver oportunidades de realização"
     ]
   },
   "bbas3_metrics": [
     {
       "label": "Cotação",
-      "value": "R$ 16,68",
+      "value": "R$ 16,32",
       "trend": "neutral"
     },
     {
       "label": "Var. dia",
-      "value": "-1.30%",
+      "value": "-4.84%",
       "trend": "neutral"
     },
     {
@@ -98,7 +98,7 @@
     },
     {
       "label": "Upside",
-      "value": "+56.0%",
+      "value": "+59.4%",
       "trend": "up"
     },
     {
@@ -113,18 +113,17 @@
     }
   ],
   "bbas3_strategy": "Aguardar",
-  "bbas3_summary": "Status BBAS3 hoje: a cotação está em R$ 16,68 com variação de -1.30%. Após o 1T26, com lucro caindo 53% e inadimplência agro em 6.22%, o próximo gatilho será o resultado do 2T26 em agosto. A recomendação é aguardar devido à incerteza atual.",
+  "bbas3_summary": "Status BBAS3 hoje: a cotação está em R$ 16,32, com uma variação negativa de -4.84%. Após o 1T26, onde o lucro caiu 53% e a inadimplência no setor agro atingiu 6.22%, o próximo gatilho será o resultado do 2T26 em agosto. A recomendação é aguardar, considerando o consenso neutro e a expectativa de recuperação no médio prazo.",
   "executive_summary": {
-    "smartest_move": "Alocar R$35 em HAPV3 devido ao forte momentum e ajuste ao regime.",
-    "biggest_risk": "A volatilidade do IBOV, que caiu 2.08%, representa um risco concreto em um regime RISK_OFF.",
-    "best_opportunity": "HAPV3 apresenta uma assimetria risco-retorno favorável com crescimento expressivo em 5 e 21 dias.",
-    "common_mistake": "Ignorar o ajuste ao regime atual e investir em setores com baixo momentum, como tecnologia."
+    "smartest_move": "Investir em FLRY3 com R$36, aproveitando o momentum positivo e a resiliência do setor de saúde.",
+    "biggest_risk": "A manutenção de um ambiente de juros elevados pode limitar o crescimento econômico e impactar negativamente o mercado de ações.",
+    "best_opportunity": "A assimetria risco-retorno em FLRY3 é favorável, com um score alto e potencial de crescimento em um setor defensivo.",
+    "common_mistake": "Subestimar a importância de diversificação em um cenário de aversão ao risco, concentrando-se excessivamente em ativos voláteis."
   },
   "_meta": {
-    "generated_at": "2026-12-02T04:22:13.527173-03:00",
+    "generated_at": "2026-12-03T09:08:00.276986-03:00",
     "regime": "NEUTRAL / RISK_OFF",
     "sectors": [
-      "utilidades",
       "telecom",
       "saude"
     ],
