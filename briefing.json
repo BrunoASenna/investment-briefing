@@ -1,42 +1,42 @@
 {
-  "date": "03/12/2026",
+  "date": "04/12/2026",
   "regime": {
-    "label": "NEUTRAL / RISK_OFF",
-    "summary": "O regime atual NEUTRAL com perfil RISK_OFF sugere cautela, favorecendo investimentos em ativos defensivos e fundos imobiliários de papel, enquanto os investidores buscam proteção em um ambiente de incertezas."
+    "label": "NEUTRAL / BALANCED",
+    "summary": "O regime atual é NEUTRAL com perfil BALANCED, indicando um cenário de estabilidade onde investidores podem buscar equilíbrio entre ativos defensivos e de crescimento moderado, favorecendo setores como saúde e FIIs de papel."
   },
   "opportunities": [
     {
-      "ticker": "FLRY3",
-      "name": "Fleury ON",
-      "value": "36",
-      "price": "R$ 23,55",
-      "score": "0.869",
-      "reason": "Fleury ON se destaca pelo forte momentum de 4.90% nos últimos 5 dias, sendo um ativo do setor de saúde que tende a ser resiliente em períodos de aversão ao risco, como o atual regime RISK_OFF.",
-      "potential": "Com um score elevado, FLRY3 tem potencial de continuar performando bem, especialmente em um cenário de estabilidade econômica.",
-      "risk": "Baixo",
-      "horizon": "Curto a médio prazo"
-    },
-    {
-      "ticker": "RADL3",
-      "name": "Raia Drogasil ON",
-      "value": "33",
-      "price": "R$ 16,83",
-      "score": "0.784",
-      "reason": "Raia Drogasil ON apresenta um crescimento de 9.07% em 5 dias, beneficiando-se do setor de saúde, que é defensivo, e do regime RISK_OFF, que favorece empresas com demanda estável.",
-      "potential": "RADL3 pode continuar a se beneficiar da demanda consistente por produtos farmacêuticos, mantendo um crescimento estável.",
-      "risk": "Baixo",
-      "horizon": "Curto a médio prazo"
-    },
-    {
-      "ticker": "VIVT3",
-      "name": "Telefônica Vivo ON",
-      "value": "31",
-      "price": "R$ 35,19",
-      "score": "0.732",
-      "reason": "Telefônica Vivo ON teve um desempenho positivo de 14.63% em 21 dias, sendo uma escolha sólida no setor de telecomunicações, que oferece estabilidade em tempos de incerteza econômica.",
-      "potential": "A estabilidade do setor de telecomunicações pode continuar a oferecer retornos consistentes para VIVT3.",
+      "ticker": "HAPV3",
+      "name": "Hapvida ON",
+      "value": "34",
+      "price": "R$ 7,53",
+      "score": "0.797",
+      "reason": "Hapvida ON se destaca com um forte momentum de 5.31% nos últimos 5 dias, refletindo um crescimento robusto de 85.01% em 21 dias, o que é consistente com o regime BALANCED que favorece o setor de saúde.",
+      "potential": "Com um score de 0.797, Hapvida ON possui um potencial significativo de valorização, especialmente em um cenário de juros elevados que favorece ativos defensivos.",
       "risk": "Médio",
       "horizon": "Curto a médio prazo"
+    },
+    {
+      "ticker": "SBSP3",
+      "name": "Sabesp ON",
+      "value": "34",
+      "price": "R$ 28,92",
+      "score": "0.773",
+      "reason": "Sabesp ON, apesar de uma leve queda de 3.44% nos últimos 5 dias, continua sendo uma escolha sólida no setor de utilidades, beneficiando-se do regime NEUTRAL e de sua estabilidade em um cenário de juros elevados.",
+      "potential": "O score de 0.773 sugere um potencial de recuperação, especialmente se o cenário macroeconômico continuar favorecendo ativos defensivos.",
+      "risk": "Baixo",
+      "horizon": "Médio prazo"
+    },
+    {
+      "ticker": "CMIG4",
+      "name": "Cemig PN",
+      "value": "32",
+      "price": "R$ 11,25",
+      "score": "0.737",
+      "reason": "Cemig PN apresenta um desempenho estável com um leve declínio de 0.62% em 5 dias, mas um crescimento de 10.29% em 21 dias, sendo uma opção atrativa no setor de utilidades em um regime BALANCED.",
+      "potential": "Com um score de 0.737, Cemig PN tem potencial para ganhos moderados, alinhado com a estabilidade do regime atual.",
+      "risk": "Baixo",
+      "horizon": "Médio prazo"
     }
   ],
   "macro_indicators": [
@@ -54,41 +54,41 @@
     },
     {
       "label": "Dólar",
-      "value": "R$ 5,59",
+      "value": "R$ 5,69",
       "sub": "PTAX venda",
       "trend": "neutral"
     },
     {
       "label": "IBOV",
-      "value": "172.625",
-      "sub": "-1.15% hoje",
-      "trend": "down"
+      "value": "171.282",
+      "sub": "+0.34% hoje",
+      "trend": "up"
     }
   ],
-  "macro_summary": "Com a SELIC em 13,65% e uma inflação acumulada de 4,63% em 12 meses, o cenário econômico permanece desafiador, pressionando o consumo e investimentos. O IBOV recuou 1.15% hoje, refletindo o sentimento de aversão ao risco. Investidores que aportarem R$100 hoje devem considerar ativos defensivos para mitigar riscos em um ambiente de juros altos e incertezas econômicas.",
+  "macro_summary": "Com a SELIC em 13,65% e tendência estável, o ambiente continua a favorecer investimentos defensivos. O IPCA acumulado de 4,63% sugere uma inflação controlada, enquanto o IBOV subiu 0.34%, refletindo um leve otimismo no mercado. Para quem vai aportar R$100 hoje, a estratégia deve considerar ativos que se beneficiam de juros altos e inflação sob controle, como FIIs de papel e ações de setores defensivos.",
   "analysts": {
     "enter": [
-      "FLRY3 — devido ao forte momentum e resiliência do setor de saúde"
+      "HAPV3 — devido ao forte momentum e score elevado"
     ],
     "reinforce": [
-      "VIVT3 — pelo desempenho positivo em 21 dias e estabilidade do setor"
+      "HAPV3 — crescimento expressivo de 85.01% em 21 dias"
     ],
     "avoid": [
-      "Magazine Luiza — devido à volatilidade pós-eleições"
+      "Setor de materiais — momentum de apenas 0.55 em 5 dias"
     ],
     "realize": [
-      "Tenda — após queda significativa, pode haver oportunidades de realização"
+      "HAPV3 — após alta significativa, pode estar sobrecomprado"
     ]
   },
   "bbas3_metrics": [
     {
       "label": "Cotação",
-      "value": "R$ 16,32",
+      "value": "R$ 15,60",
       "trend": "neutral"
     },
     {
       "label": "Var. dia",
-      "value": "-4.84%",
+      "value": "-0.19%",
       "trend": "neutral"
     },
     {
@@ -98,7 +98,7 @@
     },
     {
       "label": "Upside",
-      "value": "+59.4%",
+      "value": "+66.8%",
       "trend": "up"
     },
     {
@@ -113,19 +113,19 @@
     }
   ],
   "bbas3_strategy": "Aguardar",
-  "bbas3_summary": "Status BBAS3 hoje: a cotação está em R$ 16,32, com uma variação negativa de -4.84%. Após o 1T26, onde o lucro caiu 53% e a inadimplência no setor agro atingiu 6.22%, o próximo gatilho será o resultado do 2T26 em agosto. A recomendação é aguardar, considerando o consenso neutro e a expectativa de recuperação no médio prazo.",
+  "bbas3_summary": "BBAS3 está cotada a R$ 15,60, com uma variação de -0.19% hoje. Após um primeiro trimestre desafiador com lucro caindo 53% e inadimplência no setor agro de 6.22%, o próximo gatilho será o resultado do segundo trimestre em agosto. A recomendação é aguardar, dado o consenso neutro entre analistas e o potencial de upside de 66.79%.",
   "executive_summary": {
-    "smartest_move": "Investir em FLRY3 com R$36, aproveitando o momentum positivo e a resiliência do setor de saúde.",
-    "biggest_risk": "A manutenção de um ambiente de juros elevados pode limitar o crescimento econômico e impactar negativamente o mercado de ações.",
-    "best_opportunity": "A assimetria risco-retorno em FLRY3 é favorável, com um score alto e potencial de crescimento em um setor defensivo.",
-    "common_mistake": "Subestimar a importância de diversificação em um cenário de aversão ao risco, concentrando-se excessivamente em ativos voláteis."
+    "smartest_move": "Investir R$34 em HAPV3, que apresenta forte momentum e score elevado.",
+    "biggest_risk": "A manutenção de juros elevados pode limitar o crescimento econômico, impactando negativamente setores mais cíclicos.",
+    "best_opportunity": "HAPV3 oferece uma assimetria favorável com um crescimento expressivo de 85.01% em 21 dias, alinhado com o regime atual.",
+    "common_mistake": "Subestimar a importância de diversificar em um regime NEUTRAL, focando excessivamente em um único setor."
   },
   "_meta": {
-    "generated_at": "2026-12-03T09:08:00.276986-03:00",
-    "regime": "NEUTRAL / RISK_OFF",
+    "generated_at": "2026-12-04T15:32:00.938915-03:00",
+    "regime": "NEUTRAL / BALANCED",
     "sectors": [
-      "telecom",
-      "saude"
+      "saude",
+      "utilidades"
     ],
     "diversity_ok": true,
     "pipeline": "v2.0-quant"

@@ -1,57 +1,5 @@
 [
   {
-    "date": "2026-10-22",
-    "regime": {
-      "regime": "BULL",
-      "perfil": "RISK_OFF",
-      "high_rates": true,
-      "ibov_today": -1.22,
-      "r21d": 0.08827074985460696,
-      "r63d": 0.17194107600464256
-    },
-    "opportunities": [
-      {
-        "ticker": "FLRY3",
-        "name": "Fleury ON",
-        "value": "37",
-        "price": "R$ 27,94",
-        "score": "0.847",
-        "reason": "Fleury ON apresenta um forte momentum de +2.53% nos últimos 5 dias, beneficiando-se do ambiente RISK_OFF que favorece o setor de saúde, tradicionalmente defensivo.",
-        "potential": "Dado o score elevado e o ajuste ao regime, a ação tem potencial de valorização moderada a alta.",
-        "risk": "Baixo",
-        "horizon": "Curto a médio prazo"
-      },
-      {
-        "ticker": "VIVT3",
-        "name": "Telefônica Vivo ON",
-        "value": "32",
-        "price": "R$ 32,90",
-        "score": "0.745",
-        "reason": "Telefônica Vivo ON se destaca com um crescimento de 5.38% nos últimos 5 dias, sendo uma escolha sólida em telecomunicações, um setor resiliente em tempos de incerteza.",
-        "potential": "Potencial de crescimento estável, alinhado com o regime BULL/RISK_OFF.",
-        "risk": "Médio",
-        "horizon": "Médio prazo"
-      },
-      {
-        "ticker": "PVBI11",
-        "name": "VBI Prime Properties",
-        "value": "31",
-        "price": "R$ 75,26",
-        "score": "0.729",
-        "reason": "O fundo imobiliário PVBI11 tem mostrado um bom desempenho com 14.06% de alta em 21 dias, beneficiando-se de juros elevados que favorecem FIIs de tijolo.",
-        "potential": "Moderado, com potencial de valorização em um cenário de juros altos.",
-        "risk": "Médio",
-        "horizon": "Médio a longo prazo"
-      }
-    ],
-    "macro": {
-      "selic": "13,65%",
-      "ipca": "4,58%",
-      "dolar": "R$ 5,03",
-      "ibov": "203.967"
-    }
-  },
-  {
     "date": "2026-10-23",
     "regime": {
       "regime": "BULL",
@@ -1557,6 +1505,58 @@
       "ipca": "4,63%",
       "dolar": "R$ 5,59",
       "ibov": "172.625"
+    }
+  },
+  {
+    "date": "2026-12-04",
+    "regime": {
+      "regime": "NEUTRAL",
+      "perfil": "BALANCED",
+      "high_rates": true,
+      "ibov_today": 0.34,
+      "r21d": 0.022191427603781243,
+      "r63d": null
+    },
+    "opportunities": [
+      {
+        "ticker": "HAPV3",
+        "name": "Hapvida ON",
+        "value": "34",
+        "price": "R$ 7,53",
+        "score": "0.797",
+        "reason": "Hapvida ON se destaca com um forte momentum de 5.31% nos últimos 5 dias, refletindo um crescimento robusto de 85.01% em 21 dias, o que é consistente com o regime BALANCED que favorece o setor de saúde.",
+        "potential": "Com um score de 0.797, Hapvida ON possui um potencial significativo de valorização, especialmente em um cenário de juros elevados que favorece ativos defensivos.",
+        "risk": "Médio",
+        "horizon": "Curto a médio prazo"
+      },
+      {
+        "ticker": "SBSP3",
+        "name": "Sabesp ON",
+        "value": "34",
+        "price": "R$ 28,92",
+        "score": "0.773",
+        "reason": "Sabesp ON, apesar de uma leve queda de 3.44% nos últimos 5 dias, continua sendo uma escolha sólida no setor de utilidades, beneficiando-se do regime NEUTRAL e de sua estabilidade em um cenário de juros elevados.",
+        "potential": "O score de 0.773 sugere um potencial de recuperação, especialmente se o cenário macroeconômico continuar favorecendo ativos defensivos.",
+        "risk": "Baixo",
+        "horizon": "Médio prazo"
+      },
+      {
+        "ticker": "CMIG4",
+        "name": "Cemig PN",
+        "value": "32",
+        "price": "R$ 11,25",
+        "score": "0.737",
+        "reason": "Cemig PN apresenta um desempenho estável com um leve declínio de 0.62% em 5 dias, mas um crescimento de 10.29% em 21 dias, sendo uma opção atrativa no setor de utilidades em um regime BALANCED.",
+        "potential": "Com um score de 0.737, Cemig PN tem potencial para ganhos moderados, alinhado com a estabilidade do regime atual.",
+        "risk": "Baixo",
+        "horizon": "Médio prazo"
+      }
+    ],
+    "macro": {
+      "selic": "13,65%",
+      "ipca": "4,63%",
+      "dolar": "R$ 5,69",
+      "ibov": "171.282"
     }
   }
 ]
