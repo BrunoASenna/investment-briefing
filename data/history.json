@@ -1,57 +1,5 @@
 [
   {
-    "date": "2026-10-23",
-    "regime": {
-      "regime": "BULL",
-      "perfil": "BALANCED",
-      "high_rates": true,
-      "ibov_today": -0.1,
-      "r21d": 0.09744203208584928,
-      "r63d": 0.1630313043602247
-    },
-    "opportunities": [
-      {
-        "ticker": "HAPV3",
-        "name": "Hapvida ON",
-        "value": "34",
-        "price": "R$ 8,47",
-        "score": "0.707",
-        "reason": "Hapvida se destaca pelo forte momentum de +2.17% nos últimos 5 dias e uma valorização expressiva de +27.37% em 21 dias, indicando resiliência no setor de saúde em um regime BALANCED.",
-        "potential": "Com um score de 0.707 e um regime favorável, há potencial para continuidade na valorização, especialmente se o mercado mantiver o otimismo.",
-        "risk": "Médio",
-        "horizon": "Curto a médio prazo"
-      },
-      {
-        "ticker": "LREN3",
-        "name": "Lojas Renner ON",
-        "value": "33",
-        "price": "R$ 14,23",
-        "score": "0.701",
-        "reason": "Lojas Renner apresenta um crescimento de +5.41% em 5 dias e +27.39% em 21 dias, refletindo um desempenho robusto no setor de varejo, mesmo em um ambiente de juros elevados.",
-        "potential": "O score de 0.701 sugere que a ação ainda possui espaço para crescimento, especialmente se o consumo interno se fortalecer.",
-        "risk": "Médio",
-        "horizon": "Curto a médio prazo"
-      },
-      {
-        "ticker": "TOTS3",
-        "name": "TOTVS ON",
-        "value": "33",
-        "price": "R$ 44,35",
-        "score": "0.699",
-        "reason": "TOTVS tem se beneficiado de um aumento de +10.08% em 5 dias e +24.75% em 21 dias, impulsionado pela demanda por soluções tecnológicas em um mercado que valoriza inovação.",
-        "potential": "Apesar do score de 0.699, a menor adaptação ao regime BALANCED sugere que o potencial de crescimento pode ser mais limitado comparado a outros setores.",
-        "risk": "Médio",
-        "horizon": "Curto a médio prazo"
-      }
-    ],
-    "macro": {
-      "selic": "13,65%",
-      "ipca": "4,58%",
-      "dolar": "R$ 5,04",
-      "ibov": "203.920"
-    }
-  },
-  {
     "date": "2026-10-26",
     "regime": {
       "regime": "BEAR",
@@ -1557,6 +1505,58 @@
       "ipca": "4,63%",
       "dolar": "R$ 5,69",
       "ibov": "171.282"
+    }
+  },
+  {
+    "date": "2026-12-07",
+    "regime": {
+      "regime": "NEUTRAL",
+      "perfil": "RISK_OFF",
+      "high_rates": true,
+      "ibov_today": -0.83,
+      "r21d": 0.016094524706363723,
+      "r63d": null
+    },
+    "opportunities": [
+      {
+        "ticker": "KNCR11",
+        "name": "Kinea Rendimentos CRI",
+        "value": "34",
+        "price": "R$ 102,44",
+        "score": "0.792",
+        "reason": "KNCR11 é atrativo hoje devido à sua resiliência em períodos de RISK_OFF, com um momentum de -2.07% nos últimos 5 dias, indicando potencial de recuperação. O setor de FIIs de papel é favorecido por juros altos.",
+        "potential": "Com um score de 0.792, o ativo tem potencial de recuperação à medida que o mercado busca segurança.",
+        "risk": "Baixo",
+        "horizon": "Curto a médio prazo"
+      },
+      {
+        "ticker": "RADL3",
+        "name": "Raia Drogasil ON",
+        "value": "34",
+        "price": "R$ 16,77",
+        "score": "0.766",
+        "reason": "RADL3 apresenta um desempenho positivo de 14.16% nos últimos 21 dias, destacando-se no setor de saúde, que é menos volátil em ambientes de risco elevado.",
+        "potential": "Com um score de 0.766, há espaço para crescimento moderado, especialmente com a estabilidade do setor de saúde.",
+        "risk": "Médio",
+        "horizon": "Médio prazo"
+      },
+      {
+        "ticker": "VIVT3",
+        "name": "Telefônica Vivo ON",
+        "value": "32",
+        "price": "R$ 34,84",
+        "score": "0.718",
+        "reason": "VIVT3 tem um bom desempenho de 11.95% nos últimos 21 dias, beneficiando-se do interesse em telecomunicações em tempos de incerteza econômica.",
+        "potential": "O score de 0.718 sugere um potencial de valorização moderado, alinhado com a demanda por serviços essenciais.",
+        "risk": "Médio",
+        "horizon": "Médio prazo"
+      }
+    ],
+    "macro": {
+      "selic": "13,65%",
+      "ipca": "4,63%",
+      "dolar": "R$ 5,67",
+      "ibov": "168.867"
     }
   }
 ]
