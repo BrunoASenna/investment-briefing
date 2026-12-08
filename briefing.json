@@ -1,42 +1,42 @@
 {
-  "date": "07/12/2026",
+  "date": "08/12/2026",
   "regime": {
-    "label": "NEUTRAL / RISK_OFF",
-    "summary": "O regime atual é NEUTRAL com perfil RISK_OFF, indicando que investidores devem priorizar ativos defensivos e FIIs de papel devido ao ambiente de juros elevados."
+    "label": "NEUTRAL / BALANCED",
+    "summary": "O regime atual é NEUTRAL com um perfil BALANCED, indicando que o mercado está em um estado de equilíbrio, favorecendo investimentos em ativos defensivos e FIIs de papel devido aos juros elevados."
   },
   "opportunities": [
     {
-      "ticker": "KNCR11",
-      "name": "Kinea Rendimentos CRI",
+      "ticker": "HAPV3",
+      "name": "Hapvida ON",
       "value": "34",
-      "price": "R$ 102,44",
-      "score": "0.792",
-      "reason": "KNCR11 é atrativo hoje devido à sua resiliência em períodos de RISK_OFF, com um momentum de -2.07% nos últimos 5 dias, indicando potencial de recuperação. O setor de FIIs de papel é favorecido por juros altos.",
-      "potential": "Com um score de 0.792, o ativo tem potencial de recuperação à medida que o mercado busca segurança.",
-      "risk": "Baixo",
-      "horizon": "Curto a médio prazo"
+      "price": "R$ 7,14",
+      "score": "0.755",
+      "reason": "Hapvida ON apresenta um forte momentum de 60.45% em 21 dias, destacando-se no setor de saúde que é defensivo e se alinha bem com o regime BALANCED atual.",
+      "potential": "Dada a alta pontuação e o ajuste ao regime, há potencial para ganhos adicionais, especialmente se o momentum positivo continuar.",
+      "risk": "Médio",
+      "horizon": "curto a médio prazo"
     },
     {
-      "ticker": "RADL3",
-      "name": "Raia Drogasil ON",
-      "value": "34",
-      "price": "R$ 16,77",
-      "score": "0.766",
-      "reason": "RADL3 apresenta um desempenho positivo de 14.16% nos últimos 21 dias, destacando-se no setor de saúde, que é menos volátil em ambientes de risco elevado.",
-      "potential": "Com um score de 0.766, há espaço para crescimento moderado, especialmente com a estabilidade do setor de saúde.",
-      "risk": "Médio",
-      "horizon": "Médio prazo"
+      "ticker": "KNCR11",
+      "name": "Kinea Rendimentos CRI",
+      "value": "33",
+      "price": "R$ 101,94",
+      "score": "0.746",
+      "reason": "KNCR11 é um FII de papel que se beneficia diretamente do cenário de juros elevados, oferecendo estabilidade em um regime NEUTRAL.",
+      "potential": "Potencial de retorno estável devido à alta correlação com o regime de juros elevados.",
+      "risk": "Baixo",
+      "horizon": "médio a longo prazo"
     },
     {
       "ticker": "VIVT3",
       "name": "Telefônica Vivo ON",
-      "value": "32",
-      "price": "R$ 34,84",
-      "score": "0.718",
-      "reason": "VIVT3 tem um bom desempenho de 11.95% nos últimos 21 dias, beneficiando-se do interesse em telecomunicações em tempos de incerteza econômica.",
-      "potential": "O score de 0.718 sugere um potencial de valorização moderado, alinhado com a demanda por serviços essenciais.",
+      "value": "33",
+      "price": "R$ 34,57",
+      "score": "0.728",
+      "reason": "Telefônica Vivo ON tem mostrado resiliência com um aumento de 9.47% em 21 dias, beneficiando-se da rotação setorial favorável para telecom.",
+      "potential": "Com um bom ajuste ao regime atual, VIVT3 pode continuar a oferecer retornos sólidos.",
       "risk": "Médio",
-      "horizon": "Médio prazo"
+      "horizon": "curto a médio prazo"
     }
   ],
   "macro_indicators": [
@@ -54,41 +54,41 @@
     },
     {
       "label": "Dólar",
-      "value": "R$ 5,67",
+      "value": "R$ 5,77",
       "sub": "PTAX venda",
       "trend": "neutral"
     },
     {
       "label": "IBOV",
-      "value": "168.867",
-      "sub": "-0.83% hoje",
+      "value": "167.726",
+      "sub": "-0.68% hoje",
       "trend": "down"
     }
   ],
-  "macro_summary": "A SELIC está em 13,65% com tendência estável, enquanto o IPCA acumulado em 12 meses é de 4,63%, indicando controle inflacionário. O IBOV recuou 0.83%, refletindo o perfil RISK_OFF do dia. Para um investidor com R$100, a segurança em ativos defensivos é recomendada.",
+  "macro_summary": "A SELIC em 13,65% mantém os juros elevados, favorecendo ativos defensivos. O IPCA em 4,63% sugere controle da inflação, enquanto o IBOV caiu 0,68%, refletindo incertezas fiscais. Para quem vai aportar R$100 hoje, é prudente considerar ativos que se beneficiam de juros altos, como FIIs de papel.",
   "analysts": {
     "enter": [
-      "KNCR11 — devido ao alinhamento com o regime RISK_OFF e sua estabilidade em FIIs de papel"
+      "HAPV3 — devido ao forte momentum de 60.45% em 21 dias"
     ],
     "reinforce": [
-      "RADL3 — devido ao positivo momentum de 21 dias e estabilidade no setor de saúde"
+      "VIVT3 — pelo bom desempenho de 9.47% em 21 dias"
     ],
     "avoid": [
-      "Setor de telecomunicações — devido ao momentum negativo de 5 dias"
+      "Setor industrial — momentum de 0.72 em 5 dias sugere cautela"
     ],
     "realize": [
-      "RADL3 — após alta significativa de 21 dias, pode estar sobrecomprado"
+      "HAPV3 — após alta de 60.45% em 21 dias, pode estar sobrecomprado"
     ]
   },
   "bbas3_metrics": [
     {
       "label": "Cotação",
-      "value": "R$ 15,04",
+      "value": "R$ 16,16",
       "trend": "neutral"
     },
     {
       "label": "Var. dia",
-      "value": "-1.89%",
+      "value": "+7.45%",
       "trend": "neutral"
     },
     {
@@ -98,7 +98,7 @@
     },
     {
       "label": "Upside",
-      "value": "+73.0%",
+      "value": "+61.0%",
       "trend": "up"
     },
     {
@@ -113,20 +113,20 @@
     }
   ],
   "bbas3_strategy": "Aguardar",
-  "bbas3_summary": "Status BBAS3 hoje: a cotação está em R$ 15,04, com variação de -1.89%. Após o 1T26, que registrou queda de 53% no lucro e inadimplência agro de 6.22%, o próximo gatilho é o resultado do 2T26 em agosto. O consenso é neutro, sugerindo cautela.",
+  "bbas3_summary": "Hoje, BBAS3 está cotada a R$ 16,16, com uma variação de +7.45%. Após o 1T26, onde o lucro caiu 53% e a inadimplência no setor agro foi de 6.22%, o próximo gatilho será o resultado do 2T26 em agosto. O consenso de mercado é neutro, sugerindo cautela antes de novas entradas.",
   "executive_summary": {
-    "smartest_move": "Alocar em KNCR11 com R$34, aproveitando o alinhamento com o regime RISK_OFF.",
-    "biggest_risk": "A volatilidade do IBOV em um dia RISK_OFF pode impactar ativos mais arriscados.",
-    "best_opportunity": "FIIs de papel, como KNCR11, oferecem uma boa assimetria risco-retorno com juros altos.",
-    "common_mistake": "Subestimar o impacto de juros altos em ativos de crescimento pode levar a decisões precipitadas."
+    "smartest_move": "Investir em HAPV3 com R$34, aproveitando seu forte momentum e ajuste ao regime.",
+    "biggest_risk": "A volatilidade do IBOV em um regime NEUTRAL pode impactar ativos mais arriscados.",
+    "best_opportunity": "KNCR11 oferece uma assimetria risco-retorno favorável devido aos juros elevados.",
+    "common_mistake": "Ignorar a importância de ativos defensivos em um cenário de juros altos."
   },
   "_meta": {
-    "generated_at": "2026-12-07T20:27:08.463312-03:00",
-    "regime": "NEUTRAL / RISK_OFF",
+    "generated_at": "2026-12-08T18:38:22.857043-03:00",
+    "regime": "NEUTRAL / BALANCED",
     "sectors": [
-      "telecom",
       "saude",
-      "fii_papel"
+      "fii_papel",
+      "telecom"
     ],
     "diversity_ok": true,
     "pipeline": "v2.0-quant"

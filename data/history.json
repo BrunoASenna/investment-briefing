@@ -1,57 +1,5 @@
 [
   {
-    "date": "2026-10-26",
-    "regime": {
-      "regime": "BEAR",
-      "perfil": "RISK_OFF",
-      "high_rates": true,
-      "ibov_today": -15.23,
-      "r21d": -0.054966933427916025,
-      "r63d": -0.01535438436269929
-    },
-    "opportunities": [
-      {
-        "ticker": "KNCR11",
-        "name": "Kinea Rendimentos CRI",
-        "value": "37",
-        "price": "R$ 104,93",
-        "score": "0.886",
-        "reason": "KNCR11, como um fundo imobiliário de papel, se beneficia do ambiente de juros elevados e do perfil RISK_OFF, apesar do momentum negativo de -1.40% nos últimos 5 dias.",
-        "potential": "Potencial de estabilidade com baixa volatilidade, adequado para preservação de capital.",
-        "risk": "Baixo",
-        "horizon": "curto a médio prazo"
-      },
-      {
-        "ticker": "SUZB3",
-        "name": "Suzano ON",
-        "value": "32",
-        "price": "R$ 46,62",
-        "score": "0.793",
-        "reason": "SUZB3 apresentou um forte desempenho recente com alta de 8.82% em 5 dias, indicando resiliência no setor de materiais, mesmo em um mercado desafiador.",
-        "potential": "Potencial de crescimento contínuo, impulsionado por fundamentos sólidos do setor.",
-        "risk": "Médio",
-        "horizon": "médio prazo"
-      },
-      {
-        "ticker": "BTLG11",
-        "name": "BTG Logística",
-        "value": "31",
-        "price": "R$ 99,31",
-        "score": "0.768",
-        "reason": "BTLG11, como um fundo de tijolo, oferece exposição ao setor logístico, que pode se beneficiar da demanda estável por espaços de armazenamento, apesar de uma recente queda de -3.58% em 5 dias.",
-        "potential": "Potencial de recuperação com base na resiliência do setor logístico.",
-        "risk": "Médio",
-        "horizon": "médio a longo prazo"
-      }
-    ],
-    "macro": {
-      "selic": "13,65%",
-      "ipca": "4,58%",
-      "dolar": "R$ 5,50",
-      "ibov": "173.854"
-    }
-  },
-  {
     "date": "2026-10-27",
     "regime": {
       "regime": "BEAR",
@@ -1557,6 +1505,58 @@
       "ipca": "4,63%",
       "dolar": "R$ 5,67",
       "ibov": "168.867"
+    }
+  },
+  {
+    "date": "2026-12-08",
+    "regime": {
+      "regime": "NEUTRAL",
+      "perfil": "BALANCED",
+      "high_rates": true,
+      "ibov_today": -0.68,
+      "r21d": -0.004586544282161912,
+      "r63d": -0.10482543951176035
+    },
+    "opportunities": [
+      {
+        "ticker": "HAPV3",
+        "name": "Hapvida ON",
+        "value": "34",
+        "price": "R$ 7,14",
+        "score": "0.755",
+        "reason": "Hapvida ON apresenta um forte momentum de 60.45% em 21 dias, destacando-se no setor de saúde que é defensivo e se alinha bem com o regime BALANCED atual.",
+        "potential": "Dada a alta pontuação e o ajuste ao regime, há potencial para ganhos adicionais, especialmente se o momentum positivo continuar.",
+        "risk": "Médio",
+        "horizon": "curto a médio prazo"
+      },
+      {
+        "ticker": "KNCR11",
+        "name": "Kinea Rendimentos CRI",
+        "value": "33",
+        "price": "R$ 101,94",
+        "score": "0.746",
+        "reason": "KNCR11 é um FII de papel que se beneficia diretamente do cenário de juros elevados, oferecendo estabilidade em um regime NEUTRAL.",
+        "potential": "Potencial de retorno estável devido à alta correlação com o regime de juros elevados.",
+        "risk": "Baixo",
+        "horizon": "médio a longo prazo"
+      },
+      {
+        "ticker": "VIVT3",
+        "name": "Telefônica Vivo ON",
+        "value": "33",
+        "price": "R$ 34,57",
+        "score": "0.728",
+        "reason": "Telefônica Vivo ON tem mostrado resiliência com um aumento de 9.47% em 21 dias, beneficiando-se da rotação setorial favorável para telecom.",
+        "potential": "Com um bom ajuste ao regime atual, VIVT3 pode continuar a oferecer retornos sólidos.",
+        "risk": "Médio",
+        "horizon": "curto a médio prazo"
+      }
+    ],
+    "macro": {
+      "selic": "13,65%",
+      "ipca": "4,63%",
+      "dolar": "R$ 5,77",
+      "ibov": "167.726"
     }
   }
 ]
