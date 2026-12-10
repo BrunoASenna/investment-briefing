@@ -1,48 +1,48 @@
 {
-  "date": "08/12/2026",
+  "date": "09/12/2026",
   "regime": {
     "label": "NEUTRAL / BALANCED",
-    "summary": "O regime atual é NEUTRAL com um perfil BALANCED, indicando que o mercado está em um estado de equilíbrio, favorecendo investimentos em ativos defensivos e FIIs de papel devido aos juros elevados."
+    "summary": "O regime atual NEUTRAL com perfil BALANCED sugere um ambiente de mercado onde os investidores devem buscar equilíbrio entre risco e retorno, favorecendo ativos defensivos e fundos imobiliários de papel devido aos juros elevados."
   },
   "opportunities": [
     {
-      "ticker": "HAPV3",
-      "name": "Hapvida ON",
-      "value": "34",
-      "price": "R$ 7,14",
-      "score": "0.755",
-      "reason": "Hapvida ON apresenta um forte momentum de 60.45% em 21 dias, destacando-se no setor de saúde que é defensivo e se alinha bem com o regime BALANCED atual.",
-      "potential": "Dada a alta pontuação e o ajuste ao regime, há potencial para ganhos adicionais, especialmente se o momentum positivo continuar.",
-      "risk": "Médio",
-      "horizon": "curto a médio prazo"
-    },
-    {
-      "ticker": "KNCR11",
-      "name": "Kinea Rendimentos CRI",
-      "value": "33",
-      "price": "R$ 101,94",
-      "score": "0.746",
-      "reason": "KNCR11 é um FII de papel que se beneficia diretamente do cenário de juros elevados, oferecendo estabilidade em um regime NEUTRAL.",
-      "potential": "Potencial de retorno estável devido à alta correlação com o regime de juros elevados.",
-      "risk": "Baixo",
-      "horizon": "médio a longo prazo"
-    },
-    {
       "ticker": "VIVT3",
       "name": "Telefônica Vivo ON",
-      "value": "33",
-      "price": "R$ 34,57",
-      "score": "0.728",
-      "reason": "Telefônica Vivo ON tem mostrado resiliência com um aumento de 9.47% em 21 dias, beneficiando-se da rotação setorial favorável para telecom.",
-      "potential": "Com um bom ajuste ao regime atual, VIVT3 pode continuar a oferecer retornos sólidos.",
+      "value": "35",
+      "price": "R$ 35,08",
+      "score": "0.755",
+      "reason": "A Telefônica Vivo ON apresenta um bom potencial de valorização devido ao seu desempenho positivo de +9.11% em 21 dias, apesar de um leve recuo de -0.31% em 5 dias. O setor de telecomunicações é favorecido em um regime BALANCED, oferecendo estabilidade em tempos de incerteza.",
+      "potential": "Com um score de 0.755 e forte alinhamento com o regime, a VIVT3 tem potencial de crescimento moderado, especialmente se o ambiente macroeconômico permanecer estável.",
       "risk": "Médio",
-      "horizon": "curto a médio prazo"
+      "horizon": "Médio prazo"
+    },
+    {
+      "ticker": "CMIG4",
+      "name": "Cemig PN",
+      "value": "33",
+      "price": "R$ 11,16",
+      "score": "0.719",
+      "reason": "A Cemig PN, com um score de 0.719, é uma escolha sólida no setor de utilidades, que tende a ser resiliente em ambientes de juros elevados. Apesar de uma leve queda de -0.62% em 5 dias, o ativo mostra um crescimento de +4.40% em 21 dias.",
+      "potential": "O contexto de juros elevados favorece empresas de utilidades, sugerindo um potencial de crescimento estável para a CMIG4.",
+      "risk": "Baixo",
+      "horizon": "Médio prazo"
+    },
+    {
+      "ticker": "EGIE3",
+      "name": "Engie Brasil ON",
+      "value": "32",
+      "price": "R$ 25,72",
+      "score": "0.692",
+      "reason": "Engie Brasil ON enfrenta desafios com uma queda de -7.18% em 21 dias, mas seu score de 0.692 indica que ainda há potencial de recuperação, especialmente em um regime que favorece ativos defensivos.",
+      "potential": "O potencial de recuperação é moderado, dependendo de uma estabilização no desempenho setorial e macroeconômico.",
+      "risk": "Médio",
+      "horizon": "Longo prazo"
     }
   ],
   "macro_indicators": [
     {
       "label": "SELIC",
-      "value": "13,65%",
+      "value": "N/D",
       "sub": "tendência: estável",
       "trend": "neutral"
     },
@@ -54,41 +54,41 @@
     },
     {
       "label": "Dólar",
-      "value": "R$ 5,77",
+      "value": "R$ 5,69",
       "sub": "PTAX venda",
       "trend": "neutral"
     },
     {
       "label": "IBOV",
-      "value": "167.726",
-      "sub": "-0.68% hoje",
-      "trend": "down"
+      "value": "168.112",
+      "sub": "+0.23% hoje",
+      "trend": "up"
     }
   ],
-  "macro_summary": "A SELIC em 13,65% mantém os juros elevados, favorecendo ativos defensivos. O IPCA em 4,63% sugere controle da inflação, enquanto o IBOV caiu 0,68%, refletindo incertezas fiscais. Para quem vai aportar R$100 hoje, é prudente considerar ativos que se beneficiam de juros altos, como FIIs de papel.",
+  "macro_summary": "Com a SELIC não definida mas estável, e o IPCA em 4,63%, o ambiente econômico apresenta inflação controlada. O IBOV subiu 0.23%, refletindo um mercado ligeiramente otimista. Para quem investe R$100 hoje, o cenário favorece alocações em ativos defensivos, aproveitando o regime BALANCED e a estabilidade econômica.",
   "analysts": {
     "enter": [
-      "HAPV3 — devido ao forte momentum de 60.45% em 21 dias"
+      "VIVT3 — devido ao seu forte alinhamento com o regime BALANCED e bom desempenho em 21 dias"
     ],
     "reinforce": [
-      "VIVT3 — pelo bom desempenho de 9.47% em 21 dias"
+      "CMIG4 — com momentum positivo em 21 dias e resiliência em utilidades"
     ],
     "avoid": [
-      "Setor industrial — momentum de 0.72 em 5 dias sugere cautela"
+      "EGIE3 — devido ao momentum negativo em 21 dias"
     ],
     "realize": [
-      "HAPV3 — após alta de 60.45% em 21 dias, pode estar sobrecomprado"
+      "Ativos que tiveram alta recente e podem estar sobrecomprados, como VIVT3"
     ]
   },
   "bbas3_metrics": [
     {
       "label": "Cotação",
-      "value": "R$ 16,16",
+      "value": "R$ 15,84",
       "trend": "neutral"
     },
     {
       "label": "Var. dia",
-      "value": "+7.45%",
+      "value": "-1.98%",
       "trend": "neutral"
     },
     {
@@ -98,7 +98,7 @@
     },
     {
       "label": "Upside",
-      "value": "+61.0%",
+      "value": "+64.3%",
       "trend": "up"
     },
     {
@@ -113,20 +113,19 @@
     }
   ],
   "bbas3_strategy": "Aguardar",
-  "bbas3_summary": "Hoje, BBAS3 está cotada a R$ 16,16, com uma variação de +7.45%. Após o 1T26, onde o lucro caiu 53% e a inadimplência no setor agro foi de 6.22%, o próximo gatilho será o resultado do 2T26 em agosto. O consenso de mercado é neutro, sugerindo cautela antes de novas entradas.",
+  "bbas3_summary": "BBAS3 está cotada a R$ 15,84, com uma variação de -1.98% hoje. Após o 1T26, onde o lucro caiu 53% e a inadimplência no setor agro foi de 6.22%, o próximo gatilho será o resultado do 2T26 em agosto. O consenso é neutro, sugerindo cautela até novas informações.",
   "executive_summary": {
-    "smartest_move": "Investir em HAPV3 com R$34, aproveitando seu forte momentum e ajuste ao regime.",
-    "biggest_risk": "A volatilidade do IBOV em um regime NEUTRAL pode impactar ativos mais arriscados.",
-    "best_opportunity": "KNCR11 oferece uma assimetria risco-retorno favorável devido aos juros elevados.",
-    "common_mistake": "Ignorar a importância de ativos defensivos em um cenário de juros altos."
+    "smartest_move": "Investir em VIVT3 com R$35, aproveitando seu alinhamento com o regime atual.",
+    "biggest_risk": "A volatilidade no setor de telecomunicações, que pode impactar ativos como VIVT3, em um regime NEUTRAL.",
+    "best_opportunity": "CMIG4 oferece uma boa relação risco-retorno, com resiliência em utilidades e potencial de crescimento estável.",
+    "common_mistake": "Subestimar o impacto dos juros elevados em setores mais alavancados, levando a decisões precipitadas."
   },
   "_meta": {
-    "generated_at": "2026-12-08T18:38:22.857043-03:00",
+    "generated_at": "2026-12-09T21:26:31.048424-03:00",
     "regime": "NEUTRAL / BALANCED",
     "sectors": [
-      "saude",
-      "fii_papel",
-      "telecom"
+      "telecom",
+      "utilidades"
     ],
     "diversity_ok": true,
     "pipeline": "v2.0-quant"
